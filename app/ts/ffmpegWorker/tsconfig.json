@@ -4,6 +4,7 @@
 		"paths": {
 			"common/*": ["../common/*"]
 		},
+		"types": ["emscripten"],
 	},
 	"extends": "../common/tsconfig.json",
 	"include": ["../common", "."]

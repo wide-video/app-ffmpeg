@@ -1,1 +1,4 @@
+- executing `-vcodec libx264` throws `Uncaught RuntimeError: function signature mismatch`
+	- can be fixed by using `-vcodec libx264 -x264-params "lookahead-threads=1"`
+	- changing x264 build to use `--host=x86-gnu` or removing `-flto` makes no difference in runtime
 - [showOpenFilePicker and showSaveFilePicker are not available in <iframe>](https://github.com/WICG/file-system-access/issues/245) but Puter has its own https://docs.puter.com/UI/showSaveFilePicker/

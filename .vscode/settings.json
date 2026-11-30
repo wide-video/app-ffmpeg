@@ -2,6 +2,6 @@
 	"editor.insertSpaces": false,
 	"editor.detectIndentation": false,
 	"editor.renderWhitespace": "all",
-	"typescript.tsdk": "node_modules\\typescript\\lib",
+	"typescript.experimental.useTsgo": true,
 	"git.ignoreLimitWarning": true
 }

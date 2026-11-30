@@ -73,7 +73,7 @@ async function run() {
 						let errors = result.errors.length + result.warnings.length;
 						if(!errors)
 							try {
-								childProcess.execSync(`tsc -p ${tsConfigPath} --noEmit`, {stdio:"inherit"});
+								childProcess.execSync(`npx tsc -p ${tsConfigPath} --noEmit`, {stdio:"inherit"});
 							} catch(error) {
 								errors = "typescript";
 							}

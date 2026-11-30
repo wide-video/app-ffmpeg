@@ -3,17 +3,18 @@
 	"version": "1.0.0",
 	"description": "ffmpeg.wide.video",
 	"engines": {
-		"node": "20.10.0"
+		"node": ">=22"
 	},
 	"dependencies": {
-		"@types/emscripten": "1.40.1"
+		"@types/emscripten": "1.41.6"
 	},
 	"devDependencies": {
-		"@eslint/js": "8.41.0",
-		"esbuild": "0.25.8",
-		"eslint": "9.33.0",
-		"terser": "5.43.1",
-		"typescript": "5.9.2",
-		"typescript-eslint": "8.41.0"
+		"@eslint/js": "10.0.1",
+		"@types/emscripten": "1.41.6",
+		"esbuild": "0.28.2",
+		"eslint": "10.15.0",
+		"terser": "5.51.4",
+		"typescript": "npm:@typescript/typescript6@6.0.2",
+		"typescript-eslint": "8.74.0"
 	}
 }

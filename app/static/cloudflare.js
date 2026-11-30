@@ -10,9 +10,10 @@ let headers = `/*
 	Access-Control-Allow-Origin: *
 	Access-Control-Expose-Headers: *
 	Cache-Control: public, max-age=604800, s-maxage=604800, immutable
-	Cross-Origin-Opener-Policy: same-origin
 	Cross-Origin-Embedder-Policy: require-corp
-	Cross-Origin-Resource-Policy: cross-origin\n\n`;
+	Cross-Origin-Opener-Policy: same-origin
+	Cross-Origin-Resource-Policy: cross-origin
+	Document-Isolation-Policy: isolate-and-credentialless\n\n`;
 
 function readFileSync(path) {
 	try {
